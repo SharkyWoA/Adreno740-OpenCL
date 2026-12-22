@@ -337,9 +337,9 @@ cl_int CL_API_CALL a740_clGetPlatformInfo(cl_platform_id platform, cl_platform_i
     if (!platform || platform->magic != A740_CL_MAGIC_PLATFORM) return CL_INVALID_PLATFORM;
     switch (param_name) {
         case CL_PLATFORM_PROFILE:    return ret_str("FULL_PROFILE", param_value_size, param_value, param_value_size_ret);
-        case CL_PLATFORM_VERSION:    return ret_str("OpenCL 3.0 SharkyWoA Adreno740 Native", param_value_size, param_value, param_value_size_ret);
-        case CL_PLATFORM_NAME:       return ret_str("SharkyWoA Adreno 740 Native OpenCL", param_value_size, param_value, param_value_size_ret);
-        case CL_PLATFORM_VENDOR:     return ret_str("Qualcomm / SharkyWoA", param_value_size, param_value, param_value_size_ret);
+        case CL_PLATFORM_VERSION:    return ret_str("OpenCL 3.0 Xiaomi Pad 6S Pro Adreno 740 Native", param_value_size, param_value, param_value_size_ret);
+        case CL_PLATFORM_NAME:       return ret_str("Xiaomi Pad 6S Pro Adreno 740 OpenCL", param_value_size, param_value, param_value_size_ret);
+        case CL_PLATFORM_VENDOR:     return ret_str("Qualcomm / Xiaomi", param_value_size, param_value, param_value_size_ret);
         case CL_PLATFORM_EXTENSIONS: return ret_str(kPlatformExtensions, param_value_size, param_value, param_value_size_ret);
         case CL_PLATFORM_ICD_SUFFIX_KHR: return ret_str("A740", param_value_size, param_value, param_value_size_ret);
         case CL_PLATFORM_NUMERIC_VERSION: return ret_u32(CL_MAKE_VERSION(3, 0, 0), param_value_size, param_value, param_value_size_ret);
@@ -449,8 +449,8 @@ cl_int CL_API_CALL a740_clGetDeviceInfo(cl_device_id device, cl_device_info para
         case CL_DEVICE_LINKER_AVAILABLE: return ret_u32(CL_TRUE, param_value_size, param_value, param_value_size_ret);
         case CL_DEVICE_EXECUTION_CAPABILITIES: return ret_u64(CL_EXEC_KERNEL | CL_EXEC_NATIVE_KERNEL, param_value_size, param_value, param_value_size_ret);
         case CL_DEVICE_QUEUE_ON_HOST_PROPERTIES: return ret_u64(CL_QUEUE_PROFILING_ENABLE | CL_QUEUE_OUT_OF_ORDER_EXEC_MODE_ENABLE, param_value_size, param_value, param_value_size_ret);
-        case CL_DEVICE_NAME: return ret_str("Qualcomm Adreno 740 (SM8550 Native OpenCL)", param_value_size, param_value, param_value_size_ret);
-        case CL_DEVICE_VENDOR: return ret_str("Qualcomm / SharkyWoA", param_value_size, param_value, param_value_size_ret);
+        case CL_DEVICE_NAME: return ret_str("Qualcomm(R) Adreno(TM) 740", param_value_size, param_value, param_value_size_ret);
+        case CL_DEVICE_VENDOR: return ret_str("Qualcomm / Xiaomi", param_value_size, param_value, param_value_size_ret);
         case CL_DRIVER_VERSION: return ret_str("1.0.8-a740-native", param_value_size, param_value, param_value_size_ret);
         case CL_DEVICE_PROFILE: return ret_str("FULL_PROFILE", param_value_size, param_value, param_value_size_ret);
         case CL_DEVICE_VERSION: return ret_str("OpenCL 3.0 Adreno740 Native", param_value_size, param_value, param_value_size_ret);
